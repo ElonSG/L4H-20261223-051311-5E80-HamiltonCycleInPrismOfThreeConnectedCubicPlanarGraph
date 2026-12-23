@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-051311-5E80-HamiltonCycleInPrismOfThreeConnectedCubicPlanarGraph",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992",
+      "source": {
+        "revision": "5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+        "path": "README.md",
+        "sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
+        "authors": [
+          "Moshe Rosenfeld",
+          "David Barnette"
+        ],
+        "locator": "Open Problem Garden 47356, second discussion paragraph, first sentence",
+        "prior_credit": "The Garden credits Rosenfeld and Barnette. Špacapan confirms the cubic case on page 6. The graph encoding adapts work by @pyaf and @sntntHb."
+      },
+      "reading": {
+        "en": {
+          "statement": "The prism of every finite simple 3-connected cubic planar graph has a Hamilton cycle.",
+          "title": "A Hamilton cycle in the prism of a 3-connected cubic planar graph",
+          "value": "The cubic hypothesis guarantees one spanning cycle despite the known failure for arbitrary 3-connected planar graphs."
+        },
+        "zh": {
+          "statement": "每个有限简单的三连通三正则平面图的棱柱图都含有一个哈密顿圈。",
+          "title": "三连通三正则平面图的棱柱图含有哈密顿圈",
+          "value": "一般三连通平面图已有反例，加上三正则条件后可以保证棱柱图中有一个哈密顿圈。"
+        }
+      }
+    }
+  }
 }
