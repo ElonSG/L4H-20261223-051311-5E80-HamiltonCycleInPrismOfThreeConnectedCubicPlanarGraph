@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "prism",
+      "id": "prism",
+      "lean_fragment": "SimpleGraph.boxProd G (⊤ : SimpleGraph (Fin 2))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "connected",
+      "id": "connected",
+      "lean_fragment": "X.card ≤ 2 → (G.induce ((X : Set V)ᶜ)).Connected",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cubic",
+      "id": "cubic",
+      "lean_fragment": "∀ v, G.degree v = 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "planar",
+      "id": "planar",
+      "lean_fragment": "a : G.edgeSet → C(unitInterval, ℝ × ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Hamilton cycle",
+      "id": "cycle",
+      "lean_fragment": "C.IsHamiltonianCycle",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+  "reading": {
+    "en": {
+      "contribution": "The cubic hypothesis guarantees one spanning cycle despite the known failure for arbitrary 3-connected planar graphs.",
+      "credit": "The Garden credits Rosenfeld and Barnette. Špacapan confirms the cubic case on page 6. The graph encoding adapts work by @pyaf and @sntntHb.",
+      "motivation": "What can be guaranteed before imposing the second cycle condition?",
+      "statement": "The prism of every finite simple 3-connected cubic planar graph has a Hamilton cycle.",
+      "title": "A Hamilton cycle in the prism of a 3-connected cubic planar graph"
+    },
+    "zh": {
+      "contribution": "一般三连通平面图已有反例，加上三正则条件后可以保证棱柱图中有一个哈密顿圈。",
+      "credit": "原帖把这一结果归于 Rosenfeld 和 Barnette，Špacapan 也在第 6 页说明了三正则情形。图的表示参考了 @pyaf 和 @sntntHb 的声明。",
+      "motivation": "在要求剩余边也构成一个圈之前，先能否保证有一个哈密顿圈？",
+      "statement": "每个有限简单的三连通三正则平面图的棱柱图都含有一个哈密顿圈。",
+      "title": "三连通三正则平面图的棱柱图含有哈密顿圈"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-051311-5E80-HamiltonCycleInPrismOfThreeConnectedCubicPlanarGraph",
+  "review_scope": {
+    "boundary_cases": "The base graph has at least four vertices. Deletion of zero, one or two vertices must preserve connectivity.",
+    "correspondence": {
+      "conclusion": "One Hamiltonian closed walk in the prism.",
+      "correspondence": "A Hamilton cycle is required, with no condition on the other edges.",
+      "definitions": "A plane drawing has distinct vertices and simple edge arcs whose interiors miss vertices and one another. The prism has two copies linked by a matching.",
+      "hypotheses": "All finite simple 3-connected cubic planar graphs.",
+      "reviewer": "site-review-G52aaxNmLWDwRYqck2MDaVVZ8MOMVCMVHxGVb2nLemc",
+      "scope": "Vertex connectivity belongs to the base. The cycle conditions belong to the product.",
+      "source_statement": "The prism of every finite simple 3-connected cubic planar graph has a Hamilton cycle."
+    },
+    "dependencies": "Mathlib Hamilton cycles, Cartesian product, induced connectivity and continuous maps from the unit interval.",
+    "domains": "All finite simple 3-connected cubic planar graphs.",
+    "nonvacuity": "The complete graph on four vertices satisfies all the base conditions.",
+    "preparer": "site-publication-5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+    "reviewer": "site-review-G52aaxNmLWDwRYqck2MDaVVZ8MOMVCMVHxGVb2nLemc",
+    "source_sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
+    "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Moshe Rosenfeld",
+      "David Barnette"
+    ],
+    "locator": "Open Problem Garden 47356, second discussion paragraph, first sentence",
+    "path": "README.md",
+    "prior_credit": "The Garden credits Rosenfeld and Barnette. Špacapan confirms the cubic case on page 6. The graph encoding adapts work by @pyaf and @sntntHb.",
+    "revision": "5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+    "sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe"
+  },
+  "source_digest": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
+  "sources": {
+    "README.md": {
+      "sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Hamiltonian\nimport Mathlib.Combinatorics.SimpleGraph.Prod\nimport Mathlib.Topology.UnitInterval\n\ndef prismBase {V : Type} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] : Prop :=\n  3 < Fintype.card V ∧\n  (∀ X : Finset V, X.card ≤ 2 → (G.induce ((X : Set V)ᶜ)).Connected) ∧\n  (∀ v, G.degree v = 3) ∧\n  ∃ (p : V → ℝ × ℝ) (a : G.edgeSet → C(unitInterval, ℝ × ℝ)),\n    Function.Injective p ∧\n    (∀ e, Function.Injective (a e) ∧ s(a e 0, a e 1) = Sym2.map p e.val) ∧\n    (∀ e (t : unitInterval), (t : ℝ) ∈ Set.Ioo 0 1 → ∀ v, a e t ≠ p v) ∧\n    (∀ e f, e ≠ f → ∀ s t : unitInterval,\n      (s : ℝ) ∈ Set.Ioo 0 1 → (t : ℝ) ∈ Set.Ioo 0 1 → a e s ≠ a f t)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj],\n    prismBase G →\n    let P := SimpleGraph.boxProd G (⊤ : SimpleGraph (Fin 2))\n    ∃ x : V × Fin 2, ∃ C : P.Walk x x, C.IsHamiltonianCycle\n",
+    "state": "preparing",
+    "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992"
+  },
+  "target_id": "proposition"
+}
