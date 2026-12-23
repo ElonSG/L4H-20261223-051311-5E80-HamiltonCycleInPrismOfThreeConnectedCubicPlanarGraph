@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992",
-      "source": {
-        "revision": "5a269a311af2b3dbd00517fad6df27a8fef99e0f",
-        "path": "README.md",
-        "sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
-        "authors": [
-          "Moshe Rosenfeld",
-          "David Barnette"
-        ],
-        "locator": "Open Problem Garden 47356, second discussion paragraph, first sentence",
-        "prior_credit": "The Garden credits Rosenfeld and Barnette. Špacapan confirms the cubic case on page 6. The graph encoding adapts work by @pyaf and @sntntHb."
-      },
       "reading": {
         "en": {
           "statement": "The prism of every finite simple 3-connected cubic planar graph has a Hamilton cycle.",
@@ -36,7 +23,44 @@
           "title": "三连通三正则平面图的棱柱图含有哈密顿圈",
           "value": "一般三连通平面图已有反例，加上三正则条件后可以保证棱柱图中有一个哈密顿圈。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The base graph has at least four vertices. Deletion of zero, one or two vertices must preserve connectivity.",
+        "correspondence": {
+          "conclusion": "One Hamiltonian closed walk in the prism.",
+          "correspondence": "A Hamilton cycle is required, with no condition on the other edges.",
+          "definitions": "A plane drawing has distinct vertices and simple edge arcs whose interiors miss vertices and one another. The prism has two copies linked by a matching.",
+          "hypotheses": "All finite simple 3-connected cubic planar graphs.",
+          "reviewer": "site-review-G52aaxNmLWDwRYqck2MDaVVZ8MOMVCMVHxGVb2nLemc",
+          "scope": "Vertex connectivity belongs to the base. The cycle conditions belong to the product.",
+          "source_statement": "The prism of every finite simple 3-connected cubic planar graph has a Hamilton cycle."
+        },
+        "dependencies": "Mathlib Hamilton cycles, Cartesian product, induced connectivity and continuous maps from the unit interval.",
+        "domains": "All finite simple 3-connected cubic planar graphs.",
+        "evidence": {
+          "audit_sha256": "31a901caf59d4daf017e0922fb3e039de566da905f4e5d76b26318a6f400d74c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b8df46c16a8f201b800cfa3899676205480cfdd94e42785affb1b5e198cf63e9"
+        },
+        "nonvacuity": "The complete graph on four vertices satisfies all the base conditions.",
+        "preparer": "site-publication-5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+        "reviewer": "site-review-G52aaxNmLWDwRYqck2MDaVVZ8MOMVCMVHxGVb2nLemc",
+        "source_sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
+        "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992"
+      },
+      "source": {
+        "authors": [
+          "Moshe Rosenfeld",
+          "David Barnette"
+        ],
+        "locator": "Open Problem Garden 47356, second discussion paragraph, first sentence",
+        "path": "README.md",
+        "prior_credit": "The Garden credits Rosenfeld and Barnette. Špacapan confirms the cubic case on page 6. The graph encoding adapts work by @pyaf and @sntntHb.",
+        "revision": "5a269a311af2b3dbd00517fad6df27a8fef99e0f",
+        "sha256": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe"
+      },
+      "state": "ready",
+      "target_digest": "0e45119c9ad77b83b3d6cbbf1b3cecedfb0d2b113848de6098b13c5e76d40992"
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "prism",
+      "conclusion": "Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses.",
+      "definitions": "The Cartesian product uses the top simple graph on the two-element type, hence the base edges occur separately in two layers and each corresponding pair is joined by one vertical edge. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "connected",
+      "conclusion": "Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses.",
+      "definitions": "The vertex cardinal bound and induced connectivity after deletion of each finite set of size at most two give the usual three-vertex-connectivity condition exactly. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "cubic",
+      "conclusion": "Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses.",
+      "definitions": "The universal degree equation holds for every base vertex. The prism consequently has degree four at each vertex since exactly one vertical edge is added to the three base edges. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "planar",
+      "conclusion": "Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses.",
+      "definitions": "Distinct vertex points and injective continuous edge arcs encode a drawing. Arc endpoints are exactly their unordered graph endpoints. All arc interiors avoid every vertex point and all other edge interiors. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At least four base vertices ensure a nonempty graph and exclude small degenerate connectivity cases. Both the empty deletion and every one- or two-vertex deletion are included in the connectivity hypothesis.",
+      "clause": "cycle",
+      "conclusion": "Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses.",
+      "definitions": "A closed walk carrying the Mathlib Hamiltonian cycle predicate is a cycle visiting the full prism vertex set, and uses exactly two incident edges per vertex. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies.",
+      "dependencies": "The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result.",
+      "hypotheses": "The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors.",
+      "nonvacuity": "The complete graph on four vertices is cubic and three-connected. Drawing a triangle with a fourth vertex inside joined to its corners gives a planar embedding. Its prism has Hamiltonian cycles.",
+      "quantifiers": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism.",
+      "scope_and_credit": "The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The Garden attributes the two-cycle conjecture to Brian Alspach and Moshe Rosenfeld and the one-cycle result to Moshe Rosenfeld and David Barnette. The pinned graph encoding is credited to the Open Math Agents contributors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b8df46c16a8f201b800cfa3899676205480cfdd94e42785affb1b5e198cf63e9",
+  "repository": "lean4human/L4H-20261223-051311-5E80-HamiltonCycleInPrismOfThreeConnectedCubicPlanarGraph",
+  "reviewer_operation": "site-review-G52aaxNmLWDwRYqck2MDaVVZ8MOMVCMVHxGVb2nLemc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The universal quantifier ranges over all finite vertex types, with all finite simple graphs on those vertices and decidable graph adjacency. The graph is the base of the prism. The prism is the Cartesian product with the complete graph on two vertices. Its vertices are pairs, adjacent by a base edge in one layer or the unique edge between corresponding layer copies. The base has more than three vertices. Every induced graph remaining after deletion of at most two vertices is connected. Each base vertex has degree three and the base admits a planar drawing with pairwise disjoint edge interiors. Distinct vertex points and injective continuous edge arcs encode a drawing. Arc endpoints are exactly their unordered graph endpoints. All arc interiors avoid every vertex point and all other edge interiors. Existence of one Hamiltonian cycle in the prism of every base satisfying the stated cubic connectivity and planarity hypotheses. The archived Cada et al manuscript Theorem 1.1 covers even nonplanar three-connected cubic bases. Section 3 proves this by a spanning bipartite subgraph, a spanning even cactus and a Hamiltonian cycle in its prism. Spacapan page 6 independently confirms the result. The Garden credits Rosenfeld and Barnette. Crossref confirms the 1973 article authors and pages 389 to 394. The archived 2002 manuscript explicitly proves the stronger one-cycle theorem and is cited with its exact proof location. The exact submitted Lean file compiled successfully in Lean 4.35.0 at trust level zero with warnings treated as errors.",
+  "source_digest": "08debe4ae4466b517e652091218ecf1abad769d67402bcee9a586631495947fe",
+  "target_id": "proposition"
+}
