@@ -151,7 +151,7 @@ theorem cubic_has_perfect_matching (hdeg : ∀ v, G.degree v = 3)
     simpa only [C, ← Set.ncard_eq_toFinset_card'] using hbad
   omega
 
-/-- A finite bipartite graph of constant positive degree admits a perfect matching. -/
+/-- A finite regular bipartite graph of positive degree admits a perfect matching. -/
 theorem regular_bipartite_has_perfect_matching {k : ℕ} (hk : 0 < k)
     (hdeg : ∀ v, G.degree v = k) (hb : G.IsBipartite) :
     ∃ M : G.Subgraph, M.IsPerfectMatching := by
